@@ -1,10 +1,9 @@
 Part,Type,Quantity,Unit price (CAD),Line total (CAD),Link,Vendor,Funding,Notes
 Raspberry Pi Zero,Part,1,14.45,14.45,https://www.pishop.ca/product/raspberry-pi-zero/?src=raspberrypi,pishop,Grant,weren't they $5?
-Switches,Part,1,8.89,8.89,https://www.amazon.ca/Switches-Mechanical-Keyboard-Mounted-Replacement/dp/B0C6FH6XQ7/ref=asc_df_B0C6FH6XQ7?mcid=ca6dc9d42e0234a5b433cae3ca43f696&tag=googleshopc0c-20&linkCode=df0&hvadid=706827341429&hvpos=&hvnetw=g&hvrand=5237360751112230134&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9001033&hvtargid=pla-2465552266490&hvcampaign=21504452077&psc=1&hvocijid=5237360751112230134-B0C6FH6XQ7-&hvexpln=0&gad_source=1,They sell in a pack of 10,Paying myself,
-LEDs,Part,8,0.32,2.56,https://www.digikey.ca/en/products/detail/w-rth-elektronik/150060BS75000/4489895,Digikey,Paying myself,
-Resistors,Part,2,0.16,0.32,https://www.digikey.ca/en/products/detail/yageo/RC0201FR-13220RL/17014107,Digikey,Paying myself,
+Switches,Part,1,8.89,8.89,https://www.amazon.ca/Switches-Mechanical-Keyboard-Mounted-Replacement/dp/B0C6FH6XQ7/ref=asc_df_B0C6FH6XQ7?mcid=ca6dc9d42e0234a5b433cae3ca43f696&tag=googleshopc0c-20&linkCode=df0&hvadid=706827341429&hvpos=&hvnetw=g&hvrand=5237360751112230134&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9001033&hvtargid=pla-2465552266490&hvcampaign=21504452077&psc=1&hvocijid=5237360751112230134-B0C6FH6XQ7-&hvexpln=0&gad_source=1,They sell in a pack of 10,Grant,
+LEDs,Part,8,0.32,2.56,https://www.digikey.ca/en/products/detail/w-rth-elektronik/150060BS75000/4489895,Digikey,Grant,
+Resistors,Part,2,0.16,0.32,https://www.digikey.ca/en/products/detail/yageo/RC0201FR-13220RL/17014107,Digikey,Grant,
 3D printed parts,3D printed,1,,,,,Paying myself,
 M2.5 screws and nuts,Part,4,,,,,Paying myself,Not sold individually
 PCB,PCB,1,10.87,10.87,https://www.pcbway.com,PCBway,Grant,Hopefully can get a discount with a promo code
 Total,,,,37.09,,,,
-Grant total,,,,25.32,,,,
