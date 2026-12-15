@@ -16,3 +16,8 @@ You will need:
 |0201 LEDs|8|https://www.digikey.ca/en/products/detail/w-rth-elektronik/150060BS75000/4489895|26 cents each|
 |0201 resistors|2|https://www.digikey.ca/en/products/detail/yageo/RC0201FR-13220RL/17014107|16 cents each|
 |3D printed keycaps and spacers|3 and 4 respectively|right here|???|
+
+
+<img width="1035" height="699" alt="Screenshot 2026-12-14 at 1 46 00 PM" src="https://github.com/user-attachments/assets/d45f96c8-06c9-43b7-8411-2dbc32f03d66" />
+<img width="1121" height="851" alt="Screenshot 2026-12-14 at 8 01 02 PM" src="https://github.com/user-attachments/assets/8ddb9d8d-20bd-4992-ba48-5c4528ad196f" />
+<img width="1980" height="1307" alt="Screenshot 2026-12-14 at 8 01 26 PM" src="https://github.com/user-attachments/assets/a62a1999-86f7-45ac-9d87-352d889a7d93" />
